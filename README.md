@@ -1,4 +1,4 @@
-# Tectoro Wrapped
+# Tectoro Wrapped **[View the live story](https://abul-hasan-bin-omer.github.io/office-wrapped/)**
 
 A "Spotify Wrapped" style year-in-review for an office, shown as a scrolling story with charts.
 
@@ -23,4 +23,4 @@ Python, SQL (SQLite), pandas, matplotlib, HTML/CSS
     pip install pandas matplotlib
     python tectoro_wrapped.py
 
-Then open `tectoro_wrapped.html` in a browser.
+Then open index.html in a browser.
